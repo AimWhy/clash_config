@@ -21,7 +21,3 @@ DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 
-# 5. 支付与风控人机验证
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,recaptcha.net
-DOMAIN-SUFFIX,hcaptcha.com
