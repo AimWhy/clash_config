@@ -23,6 +23,5 @@ DOMAIN-SUFFIX,whatsapp.net
 
 # 5. 支付与风控人机验证
 DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,hcaptcha.com
