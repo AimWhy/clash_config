@@ -20,7 +20,7 @@ proxy-test-url = http://www.gstatic.com/generate_204
 resource-parser = https://raw.githubusercontent.com/sub-store-org/Sub-Store/release/sub-store-parser.loon.min.js
 geoip-url = https://geodata.kelee.one/Country-Masaiki.mmdb
 ipasn-url = https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb
-include-tun = 1.0.7.0.1/32
+include-tun = 10.7.0.1/32
 skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlytics.com
 bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.51.100.0/24,203.0.113.0/24,224.0.0.0/4,255.255.255.255/32
 
@@ -105,105 +105,105 @@ https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGIO
 
 [Host]
 # Google / YouTube
-google.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.google.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-googleapis.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.googleapis.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-gstatic.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.gstatic.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-googleusercontent.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.googleusercontent.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-youtube.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.youtube.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-ytimg.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.ytimg.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-googlevideo.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.googlevideo.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-ggpht.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.ggpht.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+google.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.google.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+googleapis.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.googleapis.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+gstatic.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.gstatic.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+googleusercontent.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.googleusercontent.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+youtube.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.youtube.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+ytimg.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.ytimg.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+googlevideo.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.googlevideo.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+ggpht.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.ggpht.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Twitter / X
-twitter.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.twitter.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-x.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.x.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-twimg.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.twimg.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+twitter.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.twitter.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+x.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.x.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+twimg.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.twimg.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Telegram
-telegram.org = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.telegram.org = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-t.me = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.t.me = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-telegram.me = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.telegram.me = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-telesco.pe = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.telesco.pe = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+telegram.org = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.telegram.org = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+t.me = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.t.me = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+telegram.me = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.telegram.me = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+telesco.pe = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.telesco.pe = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Discord
-discord.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.discord.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-discordapp.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.discordapp.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-discord.gg = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.discord.gg = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-discordapp.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.discordapp.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+discord.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.discord.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+discordapp.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.discordapp.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+discord.gg = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.discord.gg = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+discordapp.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.discordapp.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Twitch
-twitch.tv = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.twitch.tv = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-ttvnw.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.ttvnw.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-jtvnw.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.jtvnw.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+twitch.tv = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.twitch.tv = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+ttvnw.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.ttvnw.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+jtvnw.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.jtvnw.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Steam
-steampowered.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.steampowered.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-steamcommunity.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.steamcommunity.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-steamstatic.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.steamstatic.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-steamcontent.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.steamcontent.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-steamusercontent.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.steamusercontent.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+steampowered.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.steampowered.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+steamcommunity.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.steamcommunity.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+steamstatic.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.steamstatic.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+steamcontent.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.steamcontent.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+steamusercontent.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.steamusercontent.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # OpenAI / AI
-openai.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.openai.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-chatgpt.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.chatgpt.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-anthropic.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.anthropic.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-claude.ai = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.claude.ai = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+openai.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.openai.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+chatgpt.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.chatgpt.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+anthropic.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.anthropic.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+claude.ai = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.claude.ai = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Microsoft
-microsoft.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.microsoft.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-live.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.live.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-office.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.office.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-office365.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.office365.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-bing.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.bing.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-msn.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.msn.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-microsoftapp.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.microsoftapp.net = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+microsoft.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.microsoft.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+live.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.live.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+office.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.office.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+office365.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.office365.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+bing.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.bing.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+msn.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.msn.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+microsoftapp.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.microsoftapp.net = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 # Bybit
-bybit.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.bybit.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-bybit-exchange.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
-*.bybit-exchange.com = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+bybit.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.bybit.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+bybit-exchange.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
+*.bybit-exchange.com = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
-# 其他走代理的海外域名
-18comic.vip = server:https://dns.google/dns-query,https://1.1.1.1/dns-query
+# 其他
+18comic.vip = server:"https://dns.google/dns-query,https://1.1.1.1/dns-query"
 
 [Rewrite]
 
