@@ -67,6 +67,8 @@ emby = select,香港时延优选,台湾时延优选,韩国时延优选,新国时
 
 [Rule]
 
+#兜底
+FINAL,兜底后备策略
 
 
 [Remote Rule]
